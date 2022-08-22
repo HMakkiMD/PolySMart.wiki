@@ -5,7 +5,6 @@ First of all, we need to generate the simulation box consisting of all ingredien
 '''
 gmx insert-molecules -ci CGM_PEG.gro -nmol 600 -box 70 70 70 -o out.gro
 gmx insert-molecules -f out.gro -ci CGM_DesmodurN.gro -nmol 400 -o box.gro
-
 '''
 
 The output 'box.gro' and itp files of ingredients should be placed in 'data' folder. The file 'input.txt' should be edited accordingly.
