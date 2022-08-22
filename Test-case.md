@@ -3,8 +3,10 @@ This section refers to an example case for utilizing PolySMart in order to gener
 First of all, we need to generate the simulation box consisting of all ingredients. So we need to make structure file (.gro) of the system from gro files of ingredients.
 
 '''
+
 gmx insert-molecules -ci CGM_PEG.gro -nmol 600 -box 70 70 70 -o out.gro
 gmx insert-molecules -f out.gro -ci CGM_DesmodurN.gro -nmol 400 -o box.gro
+
 '''
 
 The output 'box.gro' and itp files of ingredients should be placed in 'data' folder. The file 'input.txt' should be edited accordingly.
