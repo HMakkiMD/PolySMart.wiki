@@ -1,0 +1,1 @@
+Welcome to the PolySMart wiki! With PolySMart you can perform reactions such as polymerization or crosslinking processes in a molecular dynamics (MD) simulation box. Here you can find a quick guide for utilizing codes and an example case.
