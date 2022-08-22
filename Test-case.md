@@ -2,16 +2,16 @@ This section refers to an example case for utilizing PolySMart in order to gener
 # 1. General Input
 First of all, we need to generate the simulation box consisting of all ingredients. So we need to make structure file (.gro) of the system from gro files of ingredients.
 
-gmx insert-molecules -ci CGM_PEG.gro -nmol 600 -box 70 70 70 -o out.gro
-gmx insert-molecules -f out.gro -ci CGM_DesmodurN.gro -nmol 400 -o box.gro
+"gmx insert-molecules -ci CGM_PEG.gro -nmol 600 -box 70 70 70 -o out.gro
+gmx insert-molecules -f out.gro -ci CGM_DesmodurN.gro -nmol 400 -o box.gro"
 
 The output 'box.gro' and itp files of ingredients should be placed in 'data' folder. The file 'input.txt' should be edited accordingly.
 
-1   4   1000   93.75   COH
+"1   4   1000   93.75   COH
 CGM_PEG.itp   CGM_DesmodurN.itp
 600    400
 COH   1   NCO   1
-COH     NCO   0.25   0.4   1.0   TN3   SP4   0.3   15000
+COH     NCO   0.25   0.4   1.0   TN3   SP4   0.3   15000"
 
 The first line specifies the number of the beginning loop, CPU threads, end loop, desired conversion, and bead name for conversion calculation. The second and third lines specify the itp file names of reagents and their number in the simulation box. The fourth line specifies the names of reactive beads and their functionality. The fifth line specifies the reaction between two beads and the maximum and minimum distance limit for beads that the reaction can take place within, the probability of the reaction, the type of the beads after the reaction, and the newly formed bond equilibrium and constant values. Also, the files 'new_angles_parameters.txt' and 'new_dihedrals_parameters.txt' should be edited and place all the input files in 'data' folder. The required files are uploaded in '[test_case/input_files](https://github.com/HMakkiMD/PolySMart/tree/main/test_case/input_files)' path.
 
