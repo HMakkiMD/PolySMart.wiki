@@ -1,0 +1,1 @@
+PolySMart requires python version 3.6 or greater and does not use any additional libraries.
