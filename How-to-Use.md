@@ -17,11 +17,10 @@ All input-related files are placed in "data" folder.
 ## 2. Initial Relaxation
 In this step, a single topology file of the whole system is generated and the simulation box (which is consisted of raw materials) is 
 equilibrated before switching on the reactions. To this end, you just need to run the file "run_first_relaxation_only.py" in "scripts" 
-folder.
+folder. In case you have an equilibrated structure, modify the "pre_relax.sh" and its .mdp files in a way that a very small relaxation step takes place and produce the required files.
 ## 3. Start the Reaction Loops
 In each loop of the reaction, the distance between reacting species is measured and the reaction takes place in case the desired conditions 
 (which are specified in inputs) are fulfilled. To this end, you just need to run the file "run_the_loops_only.py" in "scripts" folder.
 In case the last loop had crashed/stopped and you want to resume the loops again, or when you want to resume reactions from some 
 previous loops, you need to edit "data/inputs.txt" file and run "run_the_loops_only.py" again.
-If you want to do the whole process at once, just run the file "scripts/run_the_whole_process.py" after generating inputs. But it is 
-recommended to do steps 2 and then 3, separately. 
+ 
