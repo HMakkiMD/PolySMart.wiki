@@ -24,4 +24,5 @@ In each loop of the reaction, the distance between reacting species is measured 
 (which are specified in inputs) are fulfilled. To this end, you just need to run the file "run_the_loops_only.py" in "scripts" folder.
 In case the last loop had crashed/stopped and you want to resume the loops again, or when you want to resume reactions from some 
 previous loops, you need to edit "data/inputs.txt" file and run "run_the_loops_only.py" again.
+By default, all files produced during 'mdrun' (except .gro file) are deleted at the end of the program. If you need them, you can deactivate the deletion in the last lines of the "run_the_loops_only.py" file.
  
