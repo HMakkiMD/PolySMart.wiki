@@ -19,12 +19,13 @@ The first line specifies the number of the beginning loop, CPU threads, end loop
 # 2. Initial Relaxation
 The generation of initial topology files and equilibration of the simulation box is done by running 'scripts/run_first_relaxation_only.py'
 ```
-python3 scripts/run_first_relaxation_only.py
+cd scripts
+python3 run_first_relaxation_only.py
 ```
 # 3. Reaction Loops
 In order to start the reactions, just run the file 'scripts/run_the_loops_only.py' and wait for the process to be executed.
 ```
-python3 scripts/run_the_loops_only.py.py
+python3 run_the_loops_only.py.py
 ```
 As soon as the process meets the termination conditions (reaching the end loop or achieving the conversion limit) it will be stopped. Some example files of different loops during the process (first, 50th, 100th, and the last loop) are uploaded in '[test_case/outputs](https://github.com/HMakkiMD/PolySMart/tree/main/test_case/outputs)' path. The files 'undefined_angles.txt' and 'undefined_dihedrals.txt' consist of the newly formed angles and dihedrals that the user does not define in the input files. The chart of the conversion is depicted below. conversion evolution
 ![image](https://user-images.githubusercontent.com/107540794/185972164-3b029fea-99c4-4762-b0bb-836dba23aaac.png)
